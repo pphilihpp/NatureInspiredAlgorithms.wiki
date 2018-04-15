@@ -34,14 +34,14 @@
   -> take-best
   return: new parent array
 
-** Parameters: **
+**Parameters:**
 -> size of population
 -> mating pool size
 -> crossover probability
 -> mutation probability
 -> which algorithms
 
-** main Method:**
+**main Method:**
 define parameters
 initialize -> get 2D array
 
