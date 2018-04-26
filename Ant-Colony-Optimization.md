@@ -1,7 +1,7 @@
 Initialization
-    * open file and store in a distance-matrix (np.array,listOflists, 2-dimensions)
-    * initialize pheromone matrix with size distance-matrix and values 0,01 (a pheromones on the way between to cities)
-    * number of ants 
+    - open file and store in a distance-matrix (np.array,listOflists, 2-dimensions)
+    - initialize pheromone matrix with size distance-matrix and values 0,01 (a pheromones on the way between to cities)
+    - number of ants 
 
 - for each ant:
       - S set of possible cities
